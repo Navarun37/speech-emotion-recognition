@@ -1,0 +1,25 @@
+# ── Python ───────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ── Environments ─────────────────────────
+venv/
+.venv/
+.env
+
+# ── Jupyter ───────────────────────────────
+.ipynb_checkpoints/
+
+# ── Audio data (ใหญ่มาก) ─────────────────
+data/raw/wav_j1/
+data/raw/*.wav
+data/raw/*.csv
+
+# ── OS ────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ───────────────────────────────────
+.vscode/
+.idea/
